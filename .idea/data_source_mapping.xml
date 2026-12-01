@@ -2,6 +2,7 @@
 <project version="4">
   <component name="DataSourcePerFileMappings">
     <file url="file://$PROJECT_DIR$/cinemabox/sql/fresher/f1_promotions.sql" value="dcceb61a-9ead-4c4a-a1b4-dc3f2e6dc2e5" />
+    <file url="file://$PROJECT_DIR$/cinemabox/sql/fresher/f2_doanh_thu_theo_phong.sql" value="dcceb61a-9ead-4c4a-a1b4-dc3f2e6dc2e5" />
     <file url="file://$PROJECT_DIR$/cinemabox/sql/intern/i1_phim_dai.sql" value="dcceb61a-9ead-4c4a-a1b4-dc3f2e6dc2e5" />
   </component>
 </project>
